@@ -55,14 +55,14 @@ The program reads the key only from this environment variable. An assistant has 
 
 Say what you want in a new chat. The assistant shows the cost and waits for your yes.
 
-> Use the Fonsuma Skill. How many credits would it cost to search for Tarnfell on Taobao and Pinduoduo? Give me the quote and do not search yet.
+> Use the Fonsuma Skill. How many credits would it cost to search for insulated bottles on Taobao and Pinduoduo? Give me the quote and do not search yet.
 
 ## First lookup in a terminal
 
 Say what you are looking for. The command shows which marketplaces suit the request and what it costs at most. Nothing is bought until you type `y`.
 
 ```sh
-fonsuma shop "Tarnfell 保温杯"
+fonsuma shop "保温杯"
 ```
 
 - `--quote-only` stops after the quote, which is free.
@@ -92,7 +92,7 @@ fonsuma batch links.txt --action product
 In a script nobody can type `y`, so state the most you agree to spend. `--json` prints one object for programs.
 
 ```sh
-fonsuma shop "Tarnfell 保温杯" --marketplaces jd --json --yes --max-credits 20
+fonsuma shop "保温杯" --marketplaces jd --json --yes --max-credits 20
 ```
 
 `fonsuma --help` lists all commands. More about [lookups and fields](skills/fonsuma/references/lookups.md), [lists, orders and exit codes](skills/fonsuma/references/orders.md) and [what the results mean](skills/fonsuma/references/results.md).

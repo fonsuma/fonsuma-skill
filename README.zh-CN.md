@@ -55,14 +55,14 @@ read -rs FONSUMA_API_KEY && export FONSUMA_API_KEY
 
 新建对话，说明需求。助手会先报价，经你同意后再查询。
 
-> 请使用 Fonsuma Skill。在淘宝和拼多多搜索“Tarnfell”需要多少积分？只报价，先不要查询。
+> 请使用 Fonsuma Skill。在淘宝和拼多多搜索“保温杯”需要多少积分？只报价，先不要查询。
 
 ## 在终端中查询
 
 填写需要的商品。命令会显示适合该需求的平台与最高费用，输入 `y` 后才开始查询。
 
 ```sh
-fonsuma shop "Tarnfell 保温杯" --lang zh
+fonsuma shop "保温杯" --lang zh
 ```
 
 - 添加 `--quote-only` 仅显示报价，不收费。
@@ -92,7 +92,7 @@ fonsuma batch links.txt --action product --lang zh
 在脚本中无法输入 `y`，须注明同意使用的积分上限。添加 `--json` 可输出供程序读取的结果。
 
 ```sh
-fonsuma shop "Tarnfell 保温杯" --marketplaces jd --json --yes --max-credits 20
+fonsuma shop "保温杯" --marketplaces jd --json --yes --max-credits 20
 ```
 
 运行 `fonsuma --help --lang zh` 可查看全部命令。更多说明（英文）：[查询类型与字段](skills/fonsuma/references/lookups.md)、[列表、订单与退出码](skills/fonsuma/references/orders.md)、[结果的含义](skills/fonsuma/references/results.md)。
