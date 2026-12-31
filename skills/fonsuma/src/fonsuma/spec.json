@@ -1,0 +1,326 @@
+{
+ "from": "web/src/spec.mjs, written by scripts/sync_spec.mjs",
+ "marketplaces": [
+  {
+   "name": "taobao",
+   "en": "Taobao & Tmall",
+   "zh": "淘宝天猫"
+  },
+  {
+   "name": "jd",
+   "en": "JD",
+   "zh": "京东"
+  },
+  {
+   "name": "douyin",
+   "en": "Douyin Mall",
+   "zh": "抖音商城"
+  },
+  {
+   "name": "xiaohongshu",
+   "en": "Xiaohongshu",
+   "zh": "小红书商城"
+  },
+  {
+   "name": "pinduoduo",
+   "en": "Pinduoduo",
+   "zh": "拼多多"
+  },
+  {
+   "name": "xianyu",
+   "en": "Xianyu",
+   "zh": "闲鱼"
+  },
+  {
+   "name": "1688",
+   "en": "1688",
+   "zh": "1688"
+  }
+ ],
+ "actions": {
+  "search": {
+   "en": "Search for products",
+   "zh": "搜索商品",
+   "returns": "items",
+   "target": "keyword",
+   "params": {
+    "marketplaces": "array",
+    "keyword": "string",
+    "limit": "integer",
+    "page": "string"
+   },
+   "marketplaces": [
+    "taobao",
+    "jd",
+    "douyin",
+    "xiaohongshu",
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  },
+  "photo": {
+   "en": "Search by photo",
+   "zh": "以图搜货",
+   "returns": "items",
+   "target": "image_url",
+   "params": {
+    "image_url": "string"
+   },
+   "marketplaces": [
+    "1688"
+   ]
+  },
+  "product": {
+   "en": "Get product details",
+   "zh": "获取商品详情",
+   "returns": null,
+   "target": "url",
+   "params": {
+    "url": "string",
+    "marketplace": "string",
+    "id": "string"
+   },
+   "marketplaces": [
+    "taobao",
+    "jd",
+    "douyin",
+    "xiaohongshu",
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  },
+  "skus": {
+   "en": "Get JD variants",
+   "zh": "获取京东款式",
+   "returns": "skus",
+   "target": "url",
+   "params": {
+    "url": "string",
+    "marketplace": "string",
+    "id": "string",
+    "limit": "integer"
+   },
+   "marketplaces": [
+    "jd"
+   ]
+  },
+  "description_images": {
+   "en": "Get JD detail images",
+   "zh": "获取京东详情图",
+   "returns": null,
+   "target": "url",
+   "params": {
+    "url": "string",
+    "marketplace": "string",
+    "id": "string"
+   },
+   "marketplaces": [
+    "jd"
+   ]
+  },
+  "complete_skus": {
+   "en": "Get all Taobao variants",
+   "zh": "获取淘宝全款式",
+   "returns": null,
+   "target": "url",
+   "params": {
+    "url": "string",
+    "marketplace": "string",
+    "id": "string"
+   },
+   "marketplaces": [
+    "taobao"
+   ]
+  },
+  "reviews": {
+   "en": "Get reviews",
+   "zh": "获取买家评价",
+   "returns": "reviews",
+   "target": "url",
+   "params": {
+    "url": "string",
+    "marketplace": "string",
+    "id": "string",
+    "sort": "string",
+    "filter": "string",
+    "same_sku": "boolean",
+    "limit": "integer",
+    "page": "string"
+   },
+   "marketplaces": [
+    "taobao",
+    "jd",
+    "douyin",
+    "xiaohongshu",
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  },
+  "summary": {
+   "en": "Get a review summary",
+   "zh": "获取评价总览",
+   "returns": null,
+   "target": "url",
+   "params": {
+    "url": "string",
+    "marketplace": "string",
+    "id": "string"
+   },
+   "marketplaces": [
+    "jd",
+    "1688"
+   ]
+  },
+  "questions": {
+   "en": "Get buyer questions",
+   "zh": "获取买家问答",
+   "returns": "questions",
+   "target": "url",
+   "params": {
+    "url": "string",
+    "limit": "integer",
+    "page": "string",
+    "marketplace": "string",
+    "id": "string"
+   },
+   "marketplaces": [
+    "jd"
+   ]
+  },
+  "shop": {
+   "en": "Get a shop’s products",
+   "zh": "获取店铺商品",
+   "returns": "items",
+   "target": "url",
+   "params": {
+    "url": "string",
+    "limit": "integer",
+    "page": "string"
+   },
+   "marketplaces": [
+    "taobao",
+    "jd",
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  },
+  "seller": {
+   "en": "Get a shop profile",
+   "zh": "获取店铺资料",
+   "returns": null,
+   "target": "url",
+   "params": {
+    "url": "string"
+   },
+   "marketplaces": [
+    "jd",
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  },
+  "factories": {
+   "en": "Find factories",
+   "zh": "查找工厂",
+   "returns": "factories",
+   "target": "keyword",
+   "params": {
+    "keyword": "string",
+    "limit": "integer",
+    "page": "string"
+   },
+   "marketplaces": [
+    "1688"
+   ]
+  },
+  "wholesale": {
+   "en": "Find wholesale products",
+   "zh": "查找批发商品",
+   "returns": "offers",
+   "target": "keyword",
+   "params": {
+    "keyword": "string",
+    "sort": "string",
+    "min_price": "number",
+    "max_price": "number",
+    "limit": "integer",
+    "page": "string"
+   },
+   "marketplaces": [
+    "1688"
+   ]
+  },
+  "keywords": {
+   "en": "Get keyword ideas",
+   "zh": "获取关键词联想",
+   "returns": "keywords",
+   "target": "keyword",
+   "params": {
+    "marketplaces": "array",
+    "keyword": "string"
+   },
+   "marketplaces": [
+    "jd",
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  },
+  "trending": {
+   "en": "Get trending searches",
+   "zh": "获取热搜词",
+   "returns": "keywords",
+   "target": null,
+   "params": {
+    "marketplaces": "array"
+   },
+   "marketplaces": [
+    "pinduoduo",
+    "xianyu",
+    "1688"
+   ]
+  }
+ },
+ "shopping": {
+  "modes": {
+   "quick": {
+    "en": "Quick search",
+    "zh": "快速搜索"
+   },
+   "full": {
+    "en": "Full search",
+    "zh": "全面搜索"
+   },
+   "deep": {
+    "en": "Deep shopping",
+    "zh": "深度选购"
+   }
+  },
+  "intents": {
+   "retail": {
+    "en": "Buy new",
+    "zh": "买新品"
+   },
+   "low_price": {
+    "en": "Lowest price",
+    "zh": "找低价"
+   },
+   "used": {
+    "en": "Second-hand",
+    "zh": "买二手"
+   },
+   "wholesale": {
+    "en": "Wholesale",
+    "zh": "找货源"
+   },
+   "popular": {
+    "en": "Trending",
+    "zh": "看热门"
+   }
+  }
+ }
+}
